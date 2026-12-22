@@ -10,6 +10,6 @@
   "author": "Lorenzo Mangani <lorenzo.mangan@gmail.com>",
   "license": "ISC",
   "dependencies": {
-    "mysql2": "^3.23.1"
+    "mysql2": "^3.25.0"
   }
 }
